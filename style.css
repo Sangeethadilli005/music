@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Space Mono;
+}
+body{
+    background-color: black;
+}
+nav{
+    background-color: #1A1A2E;
+    color: white;
+    padding: 20px;
+    padding-left: 0;
+    height: 750px;
+    width: 250px;
+}
+h4{
+    background-color: #1A1A2E;
+    text-align: center;
+    color: #FF3366;
+}
+ul{
+    list-style-type: none;
+    padding: 20px;
+    padding-left: 0px;
+    background-color: #1A1A2E;
+}
+li{
+    padding: 20px;
+    font-size: small;
+    background-color: #1A1A2E;
+}
+.host{
+    display: flex;
+    flex-direction: row;
+}
+button{
+    background-color: #FF3366;
+    color: white;
+    padding: 10px;
+    border: 0;
+}
+.center{
+    background-image: url(music.jpg);
+    background-size: cover;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+h5{
+    color: #FF3366;
+}
+h3,p,h6{
+    color: white;
+}
+.play{
+    padding: 50px;
+    text-align: center;
+    width: 350px;
+}
+.part{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 10px;
+    padding: 10px;
+
+    
+}
+.one, .two, .three {
+    flex-grow: 1;
+    border: 2px solid;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    background-color: #1A1A2E;
+}
+
+.one img, .two img, .three img {
+    width: 150px;
+    height: 100px;
+    display: block;
+}
+.post{
+    flex-grow: 2;
+}
+
+img{
+    width: 100px;
+}
+
